@@ -1,0 +1,24 @@
+class Dog:
+    # Class variable (common for all objects)
+    species = "Canis familiaris"
+
+    # Constructor with two instance variables
+    def __init__(self, breed, name):
+        self.breed = breed
+        self.name = name
+
+    # Method to display dog details
+    def display(self):
+        print(f"Name: {self.name}")
+        print(f"Breed: {self.breed}")
+        print(f"Species: {Dog.species}")
+        print("-" * 30)
+
+
+# Creating two Dog objects of different breeds
+dog1 = Dog("German Shepherd", "Max")
+dog2 = Dog("Labrador Retriever", "Bella")
+
+# Display details
+dog1.display()
+dog2.display()
